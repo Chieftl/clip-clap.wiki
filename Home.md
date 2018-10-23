@@ -1,4 +1,5 @@
 Welcome to the clip-clap wiki!
 
-[English docs](en)
-[Ukrainian docs](uk)
+[English docs](../English-docs)
+
+[Українська документація](../Українська-документація)
